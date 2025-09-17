@@ -1,22 +1,17 @@
-import { Box } from "@mui/material";
-import Header from "./Header";
-import Footer from "./Footer";
+
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+import { Outlet } from "react-router-dom";
 
 
-type LayoutProps = {
-  children: React.ReactNode;
-};
 
-function Layout({ children }: LayoutProps) {
+export default function Layout() {
   return (
-    <Box>
+    <>
       <Header />
-      <Box sx={{ minHeight: "80vh", px: 4, py: 2 }}>
-        {children}
-      </Box>
+      <Outlet />
       <Footer />
-    </Box>
+    </>
   );
 }
 
-export default Layout;

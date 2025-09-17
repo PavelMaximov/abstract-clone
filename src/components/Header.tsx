@@ -21,7 +21,7 @@ const Header = () => {
             >
                 <Box sx={{ display: 'flex', alignItems: 'center', }}>
                     <Box component="img" src={logo} alt="Abstract Logo" sx={{ height: 40, }} />
-                    <Typography variant="h6" sx={{ fontWeight: 700, fontSize: "24px", pl: 0.5, }}>
+                    <Typography variant="h6" sx={{ fontWeight: 700, fontSize: "22px", pl: 0.5, }}>
                         Abstract
                     </Typography>
                     <Typography variant="h6"
@@ -88,6 +88,10 @@ const Header = () => {
                             px: 3.4,
                             py: 0.52,
                             fontSize: theme.typography.button.fontSize,
+                            ":hover":{
+                     color: "black",
+                     backgroundColor: "#fff",
+                }
                         }}>
                         Sign in
                     </Button>
